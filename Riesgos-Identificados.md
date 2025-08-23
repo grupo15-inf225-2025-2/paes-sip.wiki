@@ -2,7 +2,7 @@ El primero de ellos, sería la pérdida de datos de usuarios y resultados, en la
 Como medida de mitigación, se piensa en la implementación de un sistema de recuperación anti-desastres, que de alguna forma replique los datos de la base. 
 El estado de este riesgo sería activo, y mitigado. 
 
-El segundo riesgo identificado, vendría siendo el de la ocurrencia de problemas de seguridad y autenticación, en el que se vería comprometido el sistema de login y autenticación de los datos. 
+El segundo riesgo identificado, vendría siendo la ocurrencia de problemas de seguridad y autenticación, en el que se vería comprometido el sistema de login y autenticación de los datos. 
 Teniendo un impacto bajo, y una probabilidad de ocurrencia baja, por ende, termina siendo un riesgo de baja exposición. 
 Como medida de mitigación, se le daría una garantía a la autenticación, como, por ejemplo, mediante la encriptación de los datos sensibles (contraseñas, por ejemplo). Al igual que el anterior caso, el estado de este riesgo sería activo y mitigado. 
 
