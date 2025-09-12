@@ -1,6 +1,6 @@
 ## Objetivo General
 
-Desarrollar una plataforma web accesible y responsiva que permita a los estudiantes de la Red SIP rendir ensayos PAES y realizar prácticas libres por contenidos específicos. La plataforma integrará datos históricos oficiales y propios de la institución, entregará a los docentes herramientas de construcción y asignación de ensayos (incluyendo sincronización con Google Classroom) y ofrecerá a directivos reportes analíticos longitudinales que apoyen la toma de decisiones educativas.
+Desarrollar una plataforma web accesible y responsiva que permita a los estudiantes de la Red SIP rendir ensayos PAES y realizar prácticas libres. La plataforma integrará datos históricos oficiales y propios de la institución, entregará a los docentes herramientas de construcción y asignación de ensayos (incluyendo sincronización con Google Classroom) y ofrecerá a directivos reportes analíticos longitudinales que apoyen la toma de decisiones educativas.
 
 ---
 
