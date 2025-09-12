@@ -5,4 +5,4 @@ Hito 1:
 * [Riesgos Identificados](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Riesgos-Identificados)
 
 Hito 2:
-* 
+* [Objetivos y críterios de éxito](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Objetivos-y-críterios-de-éxito)
