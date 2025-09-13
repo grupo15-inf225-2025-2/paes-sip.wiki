@@ -27,7 +27,7 @@ Proveer a los docentes un banco de preguntas organizado por asignatura, eje y ha
 
 ### 3. Reportes y analíticas de rendimiento
 **Objetivo:**  
-Permitir a los docentes y directivos revisar resultados a través de reportes por ensayo, curso, etiquetas y tipo de pregunta. Además, los profesores y directivos podrán comparar los resultados actuales de sus alumnos con los datos históricos proporcionados por la plataforma de Datos Abiertos de Mineduc y con los registros internos de la institución.  
+Permitir a los docentes y directivos revisar resultados a través de reportes que incluyen gráficos por tipo de pregunta y porcentajes de respuestas correctas. Además, los profesores y directivos podrán comparar los resultados actuales de sus alumnos con los datos históricos proporcionados por la plataforma de Datos Abiertos de Mineduc y con los registros internos de la institución.  
 
 **Criterios de éxito:**  
 - El **100% de los ensayos y prácticas** generan reportes con porcentajes de aciertos por etiqueta.  
