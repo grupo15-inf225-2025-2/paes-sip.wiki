@@ -9,3 +9,4 @@ Hito 2:
 * [Actores relevantes y Diagrama de Contexto](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Actores-relevantes-y-Diagrama-de-contexto)
 * [Modelo de dominio](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Modelo-de-Dominio)
 * [Estimación de HUs](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Estimacion-de-HUs)
+* [Proceso descrito por el cliente](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Proceso-descrito-por-el-cliente)
