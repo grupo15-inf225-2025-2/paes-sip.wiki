@@ -2,6 +2,9 @@
 El sistema se define con las siguientes entidades que interactúan con el,
 
 ![Diagrama_de_Contexto](https://github.com/user-attachments/assets/b5b92b3f-f0b5-4f20-84ea-6b62a6d9e717)
+
+[Versión Antigua](https://github.com/doxter6/GRUPO12-2025-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
+
 ## Actores relevantes
 Se identifican los siguientes actores que tendrán interacción con el sistema que se desarrollará,
 
