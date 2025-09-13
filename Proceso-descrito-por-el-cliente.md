@@ -25,15 +25,13 @@ El sistema valida las credenciales con Google OAuth y determina el rol (estudian
 - Pueden filtrar los reportes por curso, por tipo de pregunta, por periodo, etc.
 - Descargan reportes para la toma de decisiones y seguimiento institucional.
 # 3. Flujo de integración y sincronización
-Sincronización de cursos y usuarios:
+### Sincronización de cursos y usuarios:
 Al iniciar sesión, la plataforma verifica y sincroniza la información de los estudiantes y cursos con Google Classroom y con las APIs internas de la institución.
-Carga de datos históricos:
+### Carga de datos históricos:
 Los datos oficiales del Mineduc y los registros internos de resultados se integran en la base de datos para habilitar análisis longitudinales automáticos.
 # 4. Ejecución de ensayos y recopilación de resultados
-Durante la realización del ensayo/práctica:
-El sistema presenta las preguntas secuencialmente con temporizador y guarda las respuestas de forma automática.
-Al finalizar:
-Se genera y muestra un reporte inmediato de desempeño para el estudiante y el docente.
+Durante la realización del ensayo/práctica, el sistema presenta las preguntas secuencialmente con temporizador y guarda las respuestas de forma automática.
+Al finalizar, se genera y muestra un reporte inmediato de desempeño para el estudiante y el docente.
 # 5. Generación de reportes automáticos
 Cada vez que un estudiante termina un ensayo o práctica, el sistema genera reportes automáticos con porcentajes de acierto, desglose por habilidad, comparativas históricas.
 Los docentes/directivos pueden acceder a resultados agregados/individuales cuando lo requieran.
