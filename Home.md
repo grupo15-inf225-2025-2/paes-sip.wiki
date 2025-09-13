@@ -8,4 +8,4 @@ Hito 2:
 * [Objetivos y criterios de éxito](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Objetivos-y-cr%C3%ADterios-de-%C3%A9xito)
 * [Actores relevantes y Diagrama de Contexto](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Actores-relevantes-y-Diagrama-de-contexto)
 * [Modelo de dominio](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Modelo-de-Dominio)
-* [Estimación de HUs](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Escala-de-Story-Points)
+* [Estimación de HUs](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Estimacion-de-HUs)
