@@ -1,9 +1,7 @@
 ## Diagrama de Contexto
 El sistema se define con las siguientes entidades que interactúan con el,
 
-![Diagrama_de_Contexto](
-<img width="791" height="501" alt="Diagrama_de_contexto drawio" src="https://github.com/user-attachments/assets/b5b92b3f-f0b5-4f20-84ea-6b62a6d9e717" />
-)
+![Diagrama_de_Contexto](https://github.com/user-attachments/assets/b5b92b3f-f0b5-4f20-84ea-6b62a6d9e717)
 ## Actores relevantes
 Se identifican los siguientes actores que tendrán interacción con el sistema que se desarrollará,
 
