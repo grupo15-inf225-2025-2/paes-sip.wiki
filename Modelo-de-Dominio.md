@@ -2,4 +2,4 @@
 
 [Versión Antigua](https://github.com/doxter6/GRUPO12-2025-PROYINF/wiki/Modelo-de-dominio)
 
-**Justificación de actualización:** El único cambio realizado es que Eje Tematico deja de ser atributo de Pregunta y pasa a ser su propio concepto, debido a la necesidad de graficar el desempeño de preguntas en base a etiquetas (Eje Temático).
+**Justificación de actualización:** El único cambio realizado es que Eje Tematico deja de ser atributo de Pregunta y pasa a ser su propio concepto, debido a la necesidad de graficar el desempeño de preguntas en base a etiquetas (Eje Temático) y el aumento de valor del concepto que esto conlleva.
