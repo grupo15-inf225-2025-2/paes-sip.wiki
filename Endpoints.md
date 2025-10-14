@@ -44,3 +44,8 @@ Los endpoints escogidos de /api son:
 | Contexto de ejecución | Un profesor crea un ensayo en el banco de preguntas |
 | Input | Body: `{ "titulo":"Ensayo Diagnóstico", "descripcion":"...", "preguntas":[1,2,3] }` |
 | Output esperado | **201**; Body completo de ensayo (incluye ´id´; además de los ingresados) |
+
+
+# Screenshot
+<img width="1485" height="757" alt="image" src="https://github.com/user-attachments/assets/df24fe34-1fff-4bd1-ab07-5abc61918aee" />
+
