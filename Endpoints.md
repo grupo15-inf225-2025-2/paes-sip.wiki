@@ -26,7 +26,7 @@ Los endpoints escogidos de /api son:
 |---|---|
 | Endpoint | POST /api/pregunta |
 | Contexto de ejecución | Un profesor o miembro del departamento de innovación crea/genera una nueva pregunta |
-| Input | Body: `{ "asignatura": "Ciencias y Tecnología", "tematica": "Física Cuántica", "habilidad": "Conceptualización", "pregunta", "Pregunta de prueba única", "opciones": {"a": "Opción X", "b": "Opción Y"}, "correcta": 1, "puntos": 5, "libre": True }` |
+| Input | Body: `{ "asignatura": "Ciencias y Tecnología", "tematica": "Física Cuántica", "habilidad": "Conceptualización", "pregunta", "Pregunta de prueba única", "opciones": {"a": "Opción X", "b": "Opción Y"}, "correcta": 1, "puntos": 5, "libre": True, "etiquetas": [Cuántica] }` |
 | Output esperado | **201**; Body completo de pregunta (incluye ´id´, fechas de creación y último cambio; además de los ingresados) |
 
 ### Caso: GET /api/ensayo — lista con datos
