@@ -7,7 +7,7 @@ Las mejoras implementadas —como la contenedorización con Docker, la validaci�
 | **Concern** | **Objetivo principal** | **Estado actual** | **Acciones implementadas** |
 |--------------|------------------------|-------------------|-----------------------------|
 | **Designing for Portability** | Ejecutar el sistema igual en cualquier entorno (local, nube o contenedor). | **Alto** | Uso de `Dockerfile` multi-stage, validación de `.env`, `docker-compose` unificado. |
-| **Data Integrity** | Mantener datos consistentes y relaciones válidas entre Ensayos y Preguntas. | **Medio-Alto** | Creación de tabla `EnsayoPregunta`, plan de *backfill* y validación de claves foráneas. |
-| **Fault Recovery** | Recuperarse automáticamente ante caídas de servicios o base de datos. | **Medio** | `healthcheck` en API, política `restart`, manejo de errores 503 y *graceful shutdown*. |
+| **Data Integrity** | Mantener datos consistentes y relaciones válidas entre Ensayos y Preguntas. | **Bajo** | Creación de tabla `EnsayoPregunta`, plan de *backfill* y validación de claves foráneas. |
+| **Fault Recovery** | Recuperarse automáticamente ante caídas de servicios o base de datos. | **Muy bajo** | `healthcheck` en API, política `restart`, manejo de errores 503 y *graceful shutdown*. |
 
 ---
