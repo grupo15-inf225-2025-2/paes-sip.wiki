@@ -2,6 +2,12 @@
 El proyecto demuestra una arquitectura bien pensada, centrada en tres pilares clave: portabilidad, integridad de datos y recuperación ante fallas. Se alcanzó una base sólida que permite ejecutar el sistema de forma confiable en distintos entornos, mantener consistencia en la base de datos y responder de manera resiliente ante errores de infraestructura.
 Las mejoras implementadas —como la contenedorización con Docker, la validación de variables de entorno y el rediseño de relaciones entre entidades— garantizan entornos reproducibles y datos coherentes.
 
+### Evaluación de HU's trabajadas en el Hito 2 e Hito 3
+-HU1: Marcar una pregunta como libre,  no hay concern implicado. Nivel de cobertura: Completo, puesto que no se modifica la lógica del código.
+
+-HU2: Se relaciona principalmente con el concern de Data Integrity. Esta historia de usuario, busca mantener la coherencia e integridad entre los ensayos y las preguntas, que intermedian una relación entre sí. 
+
+
 ### Concern
 
 | **Concern** | **Objetivo principal** | **Estado actual** | **Acciones implementadas** |
