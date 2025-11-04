@@ -5,7 +5,7 @@ Las mejoras implementadas —como la contenedorización con Docker, la validaci�
 ### 1. Evaluación de HU's trabajadas en el Hito 2 e Hito 3
 -HU1: Marcar una pregunta como libre,  no hay concern implicado. Nivel de cobertura: Completo, puesto que no se modifica la lógica del código.
 
--HU2: Se relaciona principalmente con el concern de Data Integrity. Esta historia de usuario, busca mantener la coherencia e integridad entre los ensayos y las preguntas, que intermedian una relación entre sí. 
+-HU5: Se relaciona principalmente con el concern de Data Integrity. Esta historia de usuario, busca mantener la coherencia e integridad entre los ensayos y las preguntas, que intermedian una relación entre sí. 
 
 
 ### 2. Concern
