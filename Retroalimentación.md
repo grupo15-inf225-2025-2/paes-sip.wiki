@@ -24,5 +24,6 @@ Esta mejora corresponde directamente a la HU5 en el flujo:
 -Yo como: Estudiante
 -Quiero: Poder rendir un ensayo asignado en la plataforma
 -Para: Medir mis conocimientos y prepararme para la prueba oficial.
+
 Con esta modificación mejorariamos la integridad de los datos, facilitando la trazabilidad entre ensayos y preguntas, y asegurando un comportamiento consistente durante la realización y registro de resultados, alineando la arquitectura de datos con los objetivos funcionales de la plataforma.
 
