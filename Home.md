@@ -15,6 +15,7 @@ Hito 3:
 * [Endpoints](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Endpoints)
 
 Hito 4:
+* [Evaluación de Arquitectura](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Evaluaci%C3%B3n-de-Arquitectura)
 * [Atributos de calidad y decisiones de arquitectura](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Atributos-de-calidad-y-desicionesde-arquitectura)
 * [Diseño y requisitos derivados de los concerns](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Diseño-y-requisitos-derivados-de-los-concerns)
 * [Trade-offs y riesgos](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Trade-offs-y-riesgos)
