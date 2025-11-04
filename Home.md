@@ -16,5 +16,4 @@ Hito 3:
 
 Hito 4:
 * [Evaluación de Arquitectura](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Evaluaci%C3%B3n-de-Arquitectura)
-* [Rationale](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Rationale)
 * [Retroalimentación](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Retroalimentacion)
