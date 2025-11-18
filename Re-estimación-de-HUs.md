@@ -36,6 +36,8 @@ HU5 - Mantener integridad entre ensayos y preguntas
 
 ###Tabla comparativa: Estimación inicial vs Re-estimación
 
+
+
 | HU  | Descripción                                  | SP Inicial | SP Re-estimado | Variación | Motivo                                                                                      |
 |-----|----------------------------------------------|------------|----------------|-----------|---------------------------------------------------------------------------------------------|
 | HU1 | Marcar pregunta como libre                   | 1          | 1              | =         | CRUD simple, sin cambios en BD ni impacto arquitectónico.                                   |
