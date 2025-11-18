@@ -20,5 +20,6 @@ Hito 4:
 
 Hito 5:
 * [Pruebas Jmeter]()
+* [Re estimación de HU´s](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/reestimaciondeHUs)
 
 
