@@ -99,8 +99,6 @@ Evaluar el comportamiento del sistema al crear ensayos en paralelo, simulando un
     }
     ```
 
-  - Header Manager:
-    - `Content-Type: application/json`
 - Objetivo:
   - Sin errores 4xx/5xx.
   - Tiempo promedio de respuesta \< **20 ms**.
