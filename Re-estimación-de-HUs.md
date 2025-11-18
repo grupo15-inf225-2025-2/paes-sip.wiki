@@ -34,7 +34,7 @@ HU5 - Mantener integridad entre ensayos y preguntas
 - Conclusión: Esta HU demandó cambios profundos en la arquitectura de datos, migración, validaciones adicionales y actualización de la API. La complejidad real superó ampliamente la estimación inicial debido a problemas estructurales que no eran visibles al comienzo del proyecto.
 
 
-### Tabla comparativa: Estimación inicial vs Re-estimación
+### 📊 Tabla comparativa: Estimación inicial vs Re-estimación
 
 
 
@@ -47,3 +47,18 @@ HU5 - Mantener integridad entre ensayos y preguntas
 | HU5 | Mantener integridad entre ensayos y preguntas| 3          | 8              | ↑↑↑       | Migración, creación de tabla intermedia, validación de FK, refactor estructural necesario.  |
 
 
+### Análisis del cambio de estimaciones
+
+- Historias CRUD simples no cambiaron
+1. HU1, HU2 y HU4 no cambiaron, esto quiere decir que la estimación inicial fue correcta para tareas de bajo riesgo.
+
+- Historias dependientes de la arquitectura aumentaron su costo
+1. HU2 y HU5 mostraron que la estimación inicial no contemplaba: problemas en el modelo de datos, rediseño de entidades, migración lógica, validación de integridad, nuevos concerns como Fault Recovery y Portability. ESto quiere decir que a arquitectura real reveló complejidad oculta imposible de anticipar al inicio.
+
+### Conclusión
+Tras los hitos posteriores a la estimación inicial, se evidenció que:
+- El costo total del proyecto en SP aumentó por descubrimiento de complejidad arquitectónica.
+- Las HU de simple CRUD no variaron.
+- Las HU relacionadas a integridad de datos y relaciones internas aumentaron.
+- La re-estimación refleja de forma más precisa la complejidad real del sistema.
+Con esta re-estimación, ahora existe una visión más completa del esfuerzo total del proyecto y una base más sólida para futuras planificaciones.
