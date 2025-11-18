@@ -1,8 +1,8 @@
 # Pruebas de performance – Hito 5
 
-Este directorio contiene el plan de pruebas de carga de EDUPAES realizado con Apache JMeter, junto con los resultados de la ejecución.
+Plan de pruebas de carga de EDUPAES realizado con Apache JMeter, junto con los resultados de la ejecución.
 
-El foco de las pruebas está en la funcionalidad de **gestión y realización de ensayos**, que es crítica para el uso real de la aplicación.
+El foco de las pruebas está en la funcionalidad de **gestión y creación de ensayos**, que es crítica para el uso real de la aplicación.
 
 - `plan-ensayos.jmx`: plan de pruebas de JMeter.
 - `results/`: resultados exportados (`.csv`) y gráficos de tiempo de respuesta (`.png`).
