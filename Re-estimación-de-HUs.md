@@ -34,7 +34,7 @@ HU5 - Mantener integridad entre ensayos y preguntas
 - Conclusión: Esta HU demandó cambios profundos en la arquitectura de datos, migración, validaciones adicionales y actualización de la API. La complejidad real superó ampliamente la estimación inicial debido a problemas estructurales que no eran visibles al comienzo del proyecto.
 
 
-###Tabla comparativa: Estimación inicial vs Re-estimación
+### Tabla comparativa: Estimación inicial vs Re-estimación
 
 
 
