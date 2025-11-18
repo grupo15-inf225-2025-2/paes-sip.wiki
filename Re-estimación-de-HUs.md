@@ -35,18 +35,13 @@ HU5 - Mantener integridad entre ensayos y preguntas
 
 
 ###Tabla comparativa: Estimación inicial vs Re-estimación
-<html><body>
-<!--StartFragment--><html><head></head><body>
-HU | Descripción | SP Inicial | SP Re-estimado | Variación | Motivo
--- | -- | -- | -- | -- | --
-HU1 | Marcar pregunta como libre | 1 | 1 | = | Lógica CRUD simple, sin impacto arquitectónico
-HU2 | Crear ensayo asignando preguntas | 2–3 | 5 | ↑ | Complejidad real mayor: validación y rediseño relación ensayo-pregunta
-HU3 | Listar preguntas | 1 | 1 | = | Endpoint trivial
-HU4 | Listar ensayos | 1 | 1 | = | Endpoint trivial
-HU5 | Integridad ensayo-pregunta | 3 | 8 | ↑↑↑ | Fue necesario rediseñar BD (tabla intermedia, FK, migración)
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+| HU  | Descripción                                  | SP Inicial | SP Re-estimado | Variación | Motivo                                                                                      |
+|-----|----------------------------------------------|------------|----------------|-----------|---------------------------------------------------------------------------------------------|
+| HU1 | Marcar pregunta como libre                   | 1          | 1              | =         | CRUD simple, sin cambios en BD ni impacto arquitectónico.                                   |
+| HU2 | Crear ensayo asignando preguntas             | 2–3        | 5              | ↑         | Rediseño de relación ensayo-pregunta, validaciones, necesidad de tabla intermedia.          |
+| HU3 | Listar preguntas                             | 1          | 1              | =         | Endpoint de lectura simple, sin lógica compleja.                                            |
+| HU4 | Listar ensayos                               | 1          | 1              | =         | Operación de lectura sin impacto arquitectónico.                                            |
+| HU5 | Mantener integridad entre ensayos y preguntas| 3          | 8              | ↑↑↑       | Migración, creación de tabla intermedia, validación de FK, refactor estructural necesario.  |
 
 
