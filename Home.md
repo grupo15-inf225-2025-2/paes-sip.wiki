@@ -19,7 +19,7 @@ Hito 4:
 * [Retroalimentación](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Retroalimentacion)
 
 Hito 5:
-* [Pruebas Jmeter]()
+* [Pruebas Jmeter](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/Pruebas-Jmeter)
 * [Re estimación de HU´s](https://github.com/grupo15-inf225-2025-2/paes-sip/wiki/reestimaciondeHUs)
 
 
